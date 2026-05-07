@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- tailwind js -->
+    <script src="js/browser@4.js"></script>
+
+    <!-- fontawsome -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- daisy css  -->
+    <link rel="stylesheet" href="css/daisyui@5.css" />
+    <!-- Style css  -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="navbar bg-red-100 shadow-sm fixed top-0">
+      <div class="flex-1">
+        <a class="btn btn-ghost text-xl">daisyUI</a>
+      </div>
+      <div class="flex-none">
+        <ul class="menu menu-horizontal px-1">
+          <li><a>Link</a></li>
+          <li>
+            <details>
+              <summary>Parent</summary>
+              <ul class="bg-base-100 rounded-t-none p-2">
+                <li><a>Link 1</a></li>
+                <li><a>Link 2</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="p-6 mt-14">
+      <h2 id="text" class="mb-4 text-2xl font-semibold text-gray-800">
+        Hello World
+      </h2>
+      <button data-color="red" class="btns border-2 py-1 px-2">red</button>
+      <button data-color="blue" class="btns border-2 py-1 px-2">blue</button>
+      <button data-color="green" class="btns border-2 py-1 px-2">green</button>
+      <!-- fontawesome js -->
+    </div>
+
+    <div class="h-lvh flex justify-center items-center">
+      <div class="w-[75%] mx-auto rounded-2xl bg-gray-300 p-6 mt-6">
+        <div
+          id="todoField"
+          class="flex flex-col items-center justify-between gap-4"
+        >
+          <h1 class="text-4xl text-gray-800 font-bold">To Do List</h1>
+
+          <!-- =========================================== inputs -->
+
+          <form id="formField" class="w-[60%] mx-auto my-4 flex flex-col">
+            <fieldset class="fieldset">
+              <legend class="fieldset-legend text-gray-800 text-2xl">
+                What is in your mind?
+              </legend>
+              <input
+                id="taskInput"
+                type="text"
+                class="input w-full py-7 text-gray-800 text-xl bg-gray-100 border-none mb-2"
+                placeholder="Type here"
+              />
+              <input
+                id="dateInput"
+                type="datetime-local"
+                class="input text-gray-500 text-xl bg-gray-100 border-none mb-6"
+              />
+              <button
+                id="submitInput"
+                type="submit"
+                class="btn w-[50%] mx-auto py-7 text-gray-100 text-xl bg-gray-800 border-none mb-2"
+              >
+                Submit
+              </button>
+            </fieldset>
+          </form>
+
+          <!-- ============================================== table -->
+          <div class="w-[80%] mx-auto overflow-x-auto">
+            <table class="table">
+              <!-- head -->
+              <thead>
+                <tr>
+                  <th>id</th>
+                  <th>Task</th>
+                  <th>Date</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="tbodyField">
+                <!-- row 1 -->
+                <!-- <tr>
+                  <td>
+                    <div class="flex items-center gap-3">
+                      <div>
+                        <div class="text-gray-800 font-bold">Task1</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <span class="badge badge-ghost text-gray-800 badge-sm"
+                      >Date</span
+                    >
+                  </td>
+                  <th class="text-end">
+                    <button class="btn btn-success btn-xs">Done</button>
+                    <button class="btn btn-error btn-xs">Delete</button>
+                  </th>
+                </tr> -->
+                <!-- row 2 -->
+
+                <!-- row 3 -->
+
+                <!-- row 4 -->
+              </tbody>
+              <!-- foot -->
+              <!-- <tfoot>
+                <tr>
+                  <th></th>
+                  <th>Name</th>
+                  <th>Job</th>
+                  <th>Favorite Color</th>
+                  <th></th>
+                </tr>
+              </tfoot> -->
+            </table>
+          </div>
+          <!-- ======================================================== -->
+        </div>
+      </div>
+    </div>
+    <!-- fontawesome js -->
+    <script src="js/all.min.js"></script>
+    <!-- main js -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
